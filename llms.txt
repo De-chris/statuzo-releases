@@ -1,0 +1,10 @@
+# Statuzo
+> Free Android app for WhatsApp and WhatsApp Business, by HavenovaX. There is no PC version.
+
+Features: save statuses and voice notes, sticker editor and sticker packs, status maker, status video splitter, video to audio, chat without saving a number, text styles.
+
+## Links
+- [Website](https://statuzo.vercel.app/)
+- [Latest version data](https://statuzo.vercel.app/latest.json)
+- [Downloads](https://github.com/De-chris/statuzo-releases/releases/latest)
+- [Privacy](https://statuzo.vercel.app/privacy.html)

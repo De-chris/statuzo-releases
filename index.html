@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Statuzo – WhatsApp Status Saver, HD Status, Video to Audio &amp; Sticker Maker (Android APK)</title>
-<meta name="description" content="Statuzo is a free Android app to save WhatsApp and WhatsApp Business statuses, view documents, post HD statuses, split long videos, turn video into audio and make stickers. Auto-updates. Download the APK.">
+<meta name="description" content="Statuzo is a free Android app to save WhatsApp and WhatsApp Business statuses, post HD statuses, split long videos, turn video into audio and make stickers. Auto-updates. Download the APK.">
 <meta name="keywords" content="Statuzo, WhatsApp status saver, status downloader, WhatsApp Business status saver, save WhatsApp status, HD status, split video for WhatsApp status, video to audio, WhatsApp sticker maker, chat without saving number, Android APK">
 <meta name="author" content="Statuzo">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -279,6 +279,19 @@
     </div>
   </header>
 
+  <section class="block" id="new">
+    <div class="wrap">
+      <h2 class="rv">New in Statuzo.</h2>
+      <div class="card rv"><div class="card-b"><ul>
+        <li>Save WhatsApp statuses and voice notes.</li>
+        <li>Sticker editor with drag, pinch and rotate, plus WhatsApp sticker packs.</li>
+        <li>Status maker with text, photos and gradients.</li>
+        <li>Status video splitter and video to audio.</li>
+        <li>Chat without saving a number, and text styles.</li>
+      </ul></div></div>
+    </div>
+  </section>
+
   <section class="block" id="download">
     <div class="wrap">
       <div class="label rv">Download</div>
@@ -480,6 +493,18 @@
     });
   }
 })();
+</script>
+<p style="text-align:center;padding:16px">By <a href="https://www.havenovax.name.ng/">HavenovaX Enterprises</a>, led by Christian Chidera. <a href="https://www.havenovax.name.ng/store">Get more from HX</a></p>
+<dialog id="hx" style="border:0;border-radius:16px;padding:24px;max-width:320px;text-align:center;background:#161a2e;color:#fff">
+  <p>Your download is starting.</p>
+  <p><a href="https://www.havenovax.name.ng/store" style="display:inline-block;padding:12px 20px;border-radius:99px;background:#7b61ff;color:#fff;text-decoration:none">Get more from HX</a></p>
+  <form method="dialog"><button>Close</button></form>
+</dialog>
+<script>
+document.addEventListener("click", function (e) {
+  var a = e.target.closest("a[href]");
+  if (a && /\.apk($|\?)/i.test(a.href)) setTimeout(function () { document.getElementById("hx").showModal(); }, 600);
+});
 </script>
 </body>
 </html>
